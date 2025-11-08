@@ -8,7 +8,7 @@
 
 #### Location: India
 
-#### Date: November 2025
+#### Date: November 8, 2025
 
 ---
 
