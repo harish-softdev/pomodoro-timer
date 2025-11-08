@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Pomodoro Timer ⏳</h1>
+
+    <div class="settings">
+      <label>Work (min):</label>
+      <input type="number" id="workTime" value="25">
+
+      <label>Break (min):</label>
+      <input type="number" id="breakTime" value="5">
+
+      <button id="apply">Apply</button>
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <div id="timer">25:00</div>
+    <h3 id="modeLabel">Work Session</h3>
+
+    <button id="start">Start</button>
+    <button id="pause">Pause</button>
+    <button id="reset">Reset</button>
+
+    <button id="darkMode">Dark Mode 🌙</button>
+
+  </div>
+
+  <audio id="alarmSound" src="https://assets.mixkit.co/sfx/download/mixkit-classic-alarm-996.wav"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
